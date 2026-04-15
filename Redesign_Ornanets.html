@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ornate TechnoServices | The Digital Atrium</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#f0f3ff",
+                        "primary-fixed-dim": "#4edea3",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#005236",
+                        "surface-tint": "#006c49",
+                        "surface-dim": "#c8dbfe",
+                        "tertiary-fixed-dim": "#ffb3af",
+                        "background": "#f9f9ff",
+                        "on-background": "#071c36",
+                        "tertiary": "#a43a3a",
+                        "tertiary-container": "#fc7c78",
+                        "on-tertiary-fixed": "#410005",
+                        "primary-container": "#10b981",
+                        "surface-container-highest": "#d6e3ff",
+                        "surface": "#f9f9ff",
+                        "tertiary-fixed": "#ffdad7",
+                        "surface-container-high": "#dee8ff",
+                        "secondary-fixed": "#d6e3ff",
+                        "primary": "#006c49",
+                        "on-surface-variant": "#3c4a42",
+                        "surface-bright": "#f9f9ff",
+                        "on-secondary-container": "#4e607e",
+                        "secondary-fixed-dim": "#b5c7ea",
+                        "inverse-primary": "#4edea3",
+                        "on-secondary-fixed": "#071c36",
+                        "on-primary-container": "#00422b",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#e7eeff",
+                        "on-surface": "#071c36",
+                        "inverse-surface": "#1f314d",
+                        "on-tertiary": "#ffffff",
+                        "outline-variant": "#bbcabf",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-container": "#711419",
+                        "on-secondary-fixed-variant": "#364764",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#c8dbfe",
+                        "on-tertiary-fixed-variant": "#842225",
+                        "surface-variant": "#d6e3ff",
+                        "on-error": "#ffffff",
+                        "outline": "#6c7a71",
+                        "inverse-on-surface": "#ecf1ff",
+                        "error": "#ba1a1a",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#6ffbbe",
+                        "on-primary-fixed": "#002113",
+                        "secondary": "#4d5f7d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f9f9ff; color: #071c36; -webkit-font-smoothing: antialiased; }
+        h1, h2, h3, h4 { font-family: 'Manrope', sans-serif; }
+        .glass-nav { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px); }
+        .primary-gradient { background: linear-gradient(135deg, #006c49 0%, #10b981 100%); }
+        .atrium-shadow { box-shadow: 0 32px 64px -4px rgba(7, 28, 54, 0.05); }
+    </style>
+</head>
+<body class="bg-background text-on-background">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 glass-nav border-b border-slate-200/20">
+<div class="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-extrabold tracking-tighter text-slate-900">
+                Ornate<span class="text-primary">Techno</span>
+</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-emerald-600 font-bold border-b-2 border-emerald-600 pb-1 font-['Manrope'] tracking-tight" href="#">Services</a>
+<a class="text-slate-600 hover:text-emerald-600 transition-colors font-medium font-['Manrope'] tracking-tight" href="#">Solutions</a>
+<a class="text-slate-600 hover:text-emerald-600 transition-colors font-medium font-['Manrope'] tracking-tight" href="#">Infrastructure</a>
+<a class="text-slate-600 hover:text-emerald-600 transition-colors font-medium font-['Manrope'] tracking-tight" href="#">Security</a>
+<a class="text-slate-600 hover:text-emerald-600 transition-colors font-medium font-['Manrope'] tracking-tight" href="#">About</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="material-symbols-outlined text-slate-600 hover:bg-slate-100/50 p-2 rounded-lg transition-all" data-icon="language">language</button>
+<button class="hidden lg:block text-slate-900 font-medium px-4 py-2 rounded-xl hover:bg-slate-100/50 transition-all">Login</button>
+<button class="primary-gradient text-white px-6 py-2.5 rounded-xl font-semibold atrium-shadow hover:opacity-90 transition-all">Get Started</button>
+</div>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative px-6 py-20 lg:py-32 overflow-hidden">
+<div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
+<div class="z-10">
+<div class="inline-flex items-center px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-xs font-semibold mb-6 tracking-wider uppercase">
+                        Enterprise Solutions 2024
+                    </div>
+<h1 class="text-5xl lg:text-7xl font-extrabold text-on-background leading-[1.1] tracking-tight mb-8">
+                        Engineering the <span class="text-primary">Digital Atrium</span> for Modern Enterprise.
+                    </h1>
+<p class="text-lg text-on-surface-variant leading-relaxed mb-10 max-w-xl">
+                        Ornate TechnoServices provides architectural clarity to complex IT ecosystems. We build scalable, light-filled digital experiences that drive conversion and operational excellence.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="primary-gradient text-white px-8 py-4 rounded-xl font-bold text-lg atrium-shadow hover:scale-[1.02] transition-transform">
+                            Initialize Project
+                        </button>
+<button class="bg-surface-container-low text-on-surface px-8 py-4 rounded-xl font-bold text-lg hover:bg-surface-container-high transition-colors">
+                            View Case Studies
+                        </button>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-20 -right-20 w-96 h-96 bg-primary-fixed-dim/20 blur-[120px] rounded-full"></div>
+<div class="relative rounded-[2rem] overflow-hidden atrium-shadow">
+<img alt="Digital architecture" class="w-full h-[500px] object-cover" data-alt="high-end minimalist clean workspace with sleek laptop, glowing green accent lights, and abstract digital architectural blueprints on screen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxxr8G-xaoFNOnx77IekYzFx61_z1qbWD1nlZsydqJ757Rvdr1hD-4fex4-rUdz-6oLB4N344iVUx4hYIacM6bcTiigzI_We7uFeKGaodXU0SGEaBiQgQUj9iBCSt8yKxjcXACCawcNtfxCZ2-qbhs-X2MvVIJUKBwWbTxQddHP7B6xYha9GUFDfsix6nXuX3yTJKK3731Ll_xrAy4JwXNuaV8NdORQWgtF378vcW4w95CrRbI17Bwyb4klG-VyILmXHUd-E0U7-p3"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Trusted By -->
+<section class="py-12 bg-surface-container-low/50">
+<div class="max-w-7xl mx-auto px-6">
+<p class="text-center text-on-surface-variant text-sm font-semibold tracking-widest uppercase mb-10">Trusted by Global Innovators</p>
+<div class="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-50 grayscale">
+<img alt="Client 1" class="h-8" data-alt="minimalist corporate logo for a tech company in grey" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-6vu9N3t-ztNv3QBlzFnMpNirR5Hnr7Eno_yhBQHJVNwGr6rboN2VZUL0erS9c9W4-S8SYCHXPCSY2wrlvDmvLBUuGAf7il4ilur1GReqfmYBcKUnRYbek2rUY98crULn9k2y8rTy1f-C1P5KjRg2DoJGbkgS_xoxLDXQ6chMemDBe7PUjUFRiy3aabRxz84tA4qhr3_tfnzCI-veRo57sN0UKfxqLTVZKcjYqZd11zsH8hrafEZM_vY3E3ZvOzcnxkwfModgb9hc"/>
+<img alt="Client 2" class="h-8" data-alt="elegant fintech company logo silhouette in grey" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBskXP-GyNhMcmNk4w-Pyu91jLo7u3Cl8NFicydtJCaW6odC8clFcgs4hZyWr9ZUweaIFLtGdI4jMbzizGXXj0Bjok7_Wi-rneLinFOyglU4QZqe3iTDtrHcAYpAfNXXZnqnz49jGPLHUQmiEGxv44zCTdBnlZsnQfiR85waaSmEjLk-32HBWIhaLHMRKZc1dreP7AUR1eXrkcc3QZOHNK_pdS27AFJt9I3_6y8jpyg0p-IXuUI2zhSVtSV2Ui2jRpgcsQ3afqUBWcZ"/>
+<img alt="Client 3" class="h-8" data-alt="modern software house logo emblem in dark grey" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjXmRleGiQd-WHWigqFXyb20DK9D5jpulVlWZ3kLpUu5zzMcf8w7MCuzPJvLdESMYpor7yTL5Eo41GInMDUPxGb9Ea9LXJfoz75ApMzdeMCdQyKQztlSopIjR6HgOmgmFoeEllcujO8E9-H8xWOa16JV68ua9RmrEUawHs0KXMzNbTo8ghacc2oVPoaFs5xEgr8n_NYUeC8BktnDFuWiK0eW1nqimFQkk8HDtK4pypInHTBPTubiktFQiztnaHWxnNb6D3LljbNf_g"/>
+<img alt="Client 4" class="h-8" data-alt="global logistics brand logo mark in neutral grey" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUCvsnpIAXNkBSjTOXSOgxcjd6y9VTeacV8IZaofMqyka9MvYSF-KoYLA8pnqOtCnWZEaG06ss13A1-K3bwnfXaSPL_d4EX9zynhr_7Y3ZIfiurhb81fSEDC-6FZGR4JrTX6JA17bNR6vaabuwbcG5lwLAUrHgIhk1Wth5Bzcktz2628OY5Pyx_XioWjtSLfTEhg187bMffCsiTGmFX507nqMVXyqAL6WezqAvLEs42wbyNzzz2tXRRXTaVQuuhyiJP1OB-2MUV3hq"/>
+<img alt="Client 5" class="h-8" data-alt="advanced robotics startup logo in grey and white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCq3U7-L7LlnYAOANVHUDaz4toeQph-qnHJEvYcX2-6ozZeSo6xsrkQnbHZ3MEjDdSx_7c827ckoIWHQanXlZExvguHs0mfavO3y-TzOIiqDSCaIlFRlP9dk81w9v99P1YdovS2l4pZ08sbvze50RXUWmaj3Q7nK446zth_kBiAbbHXErrbgZUB-krIqDfZZGSwIdK-Dsnmn-cBdia3NeE4YPm_8sSiaRlnlsT7xoJUbu4tWlODTaJMznMBV_B6d7fNjT2IrDN5vk7F"/>
+</div>
+</div>
+</section>
+<!-- Services Bento Grid -->
+<section class="py-24 px-6">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+<div class="max-w-2xl">
+<h2 class="text-4xl font-extrabold tracking-tight mb-4">Architectural Services</h2>
+<p class="text-on-surface-variant text-lg">We move away from the "boxed-in" nature of traditional IT, delivering expansive and structurally sound digital products.</p>
+</div>
+<a class="mt-6 md:mt-0 inline-flex items-center text-primary font-bold hover:underline" href="#">
+                        Explore All Capabilities <span class="material-symbols-outlined ml-2">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Website Design -->
+<div class="md:col-span-8 bg-surface-container-lowest p-8 rounded-[2rem] atrium-shadow group hover:bg-surface-container-low transition-colors">
+<div class="flex flex-col h-full justify-between">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="web">web</span>
+<h3 class="text-2xl font-bold mb-4">Website Designing</h3>
+<p class="text-on-surface-variant leading-relaxed mb-8">Creating editorial-grade web experiences that use light as a structural element to guide user focus and conversion.</p>
+</div>
+<img alt="Web design" class="rounded-xl w-full h-48 object-cover" data-alt="screenshot of a premium ultra-minimalist landing page layout with large typography and ample white space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVyUB47zkHXeaXhloRkxACFNHQSsdF1ANeiQp-KoDme3UApIHBYAI7XmXwtwzfI2awvdPE6Sc7HBffzQp7-lsZ__fKqw98bjhdW4dAjt9GYT99lJ4JzEgAkSnsr1t5n3VVeWZ1xmmDVgqCkduToxXtiYcNyo9umSdGXmGmlcRoRipB0dxmxI-IQy2jA66aOxgXZUwAN5e3YpX1LqoVbqZZhl2NvLv_EtHjNqornG_0tVMVA8BTgNcqUZLlEqAxvRXX7P09dJtteGeq"/>
+</div>
+</div>
+<!-- Digital Marketing -->
+<div class="md:col-span-4 bg-primary text-white p-8 rounded-[2rem] atrium-shadow flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary-fixed text-4xl mb-6" data-icon="campaign">campaign</span>
+<h3 class="text-2xl font-bold mb-4">Digital Marketing</h3>
+<p class="text-white/80 leading-relaxed">Precision-targeted growth strategies focused on high-intent enterprise acquisition.</p>
+</div>
+<div class="mt-8 flex items-center justify-between">
+<span class="text-4xl font-bold">140%</span>
+<span class="text-sm text-white/60">Avg. ROI</span>
+</div>
+</div>
+<!-- Software Development -->
+<div class="md:col-span-4 bg-surface-container-low p-8 rounded-[2rem] group hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="terminal">terminal</span>
+<h3 class="text-2xl font-bold mb-4">Software App Development</h3>
+<p class="text-on-surface-variant leading-relaxed">Robust backend architectures paired with high-utility legibility in frontend design.</p>
+</div>
+<!-- Mobile Apps -->
+<div class="md:col-span-4 bg-surface-container-lowest p-8 rounded-[2rem] atrium-shadow group hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="smartphone">smartphone</span>
+<h3 class="text-2xl font-bold mb-4">Mobile Apps</h3>
+<p class="text-on-surface-variant leading-relaxed">Native experiences designed for precision and fluidity in the palm of your hand.</p>
+</div>
+<!-- Cloud Services -->
+<div class="md:col-span-4 bg-surface-container-low p-8 rounded-[2rem] group hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="cloud_done">cloud_done</span>
+<h3 class="text-2xl font-bold mb-4">Cloud Services</h3>
+<p class="text-on-surface-variant leading-relaxed">Scalable infrastructure that breathes with your enterprise as you expand.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Us - Status Beacon Logic -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-20 items-center">
+<div class="relative rounded-[2rem] overflow-hidden atrium-shadow">
+<img alt="The Atrium Office" class="w-full h-[600px] object-cover" data-alt="bright open modern office atrium with high glass ceilings natural light lush indoor plants and sleek white furniture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNNO-rEuvkTUDztRbfjQQHcx-T9EjiKovXkKHSW65C0T-VVZmTj77RzWVOvA6MzyvSk0mt9sXW2rbFPIJ4OF4WqyARL9szbI4HCrsOx0181Yex1ywK1xQnBBvuN7kf_FWNOrLaa5cAZMJKJNwy6Dmz-xztIqJubhbOafWokb-qrFDgHvIiFOvy9C3gjC7zUdScJebAiiURX4WuHSsaJnUprtEGVivi4BdXAYn6tyPbzFOHbL4jR5iPjO_Kwv1qo6NCSgGVy0Q4F0mg"/>
+</div>
+<div>
+<h2 class="text-4xl font-extrabold tracking-tight mb-8 leading-tight">Why Choose The Digital Atrium?</h2>
+<div class="space-y-10">
+<div class="flex gap-6">
+<div class="mt-1 flex-shrink-0 w-8 h-8 rounded-full bg-primary-fixed-dim flex items-center justify-center">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+</div>
+<div>
+<h4 class="text-xl font-bold mb-2">Editorial Authority</h4>
+<p class="text-on-surface-variant">We don't just build apps; we curate experiences that command professional attention through typographic precision.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="mt-1 flex-shrink-0 w-8 h-8 rounded-full bg-primary-fixed-dim flex items-center justify-center">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+</div>
+<div>
+<h4 class="text-xl font-bold mb-2">Architectural Clarity</h4>
+<p class="text-on-surface-variant">Eliminating visual noise. We use tonal layering instead of rigid borders to create breathable interfaces.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="mt-1 flex-shrink-0 w-8 h-8 rounded-full bg-primary-fixed-dim flex items-center justify-center">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+</div>
+<div>
+<h4 class="text-xl font-bold mb-2">Laser-Focused Design</h4>
+<p class="text-on-surface-variant">Using primary colors sparingly as a "laser pointer" to guide users toward high-value conversions.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Process Timeline -->
+<section class="py-24 px-6 bg-surface-container-low/30">
+<div class="max-w-7xl mx-auto text-center mb-16">
+<h2 class="text-4xl font-extrabold tracking-tight mb-4">Our Seamless Process</h2>
+<div class="w-24 h-1 bg-primary-container mx-auto rounded-full"></div>
+</div>
+<div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-8 relative">
+<!-- Connecting Line -->
+<div class="hidden md:block absolute top-12 left-0 w-full h-[2px] bg-outline-variant/30 z-0"></div>
+<div class="relative z-10 text-center px-4">
+<div class="w-24 h-24 bg-surface-container-lowest atrium-shadow rounded-full flex items-center justify-center mx-auto mb-6 border-4 border-background">
+<span class="text-2xl font-bold text-primary">01</span>
+</div>
+<h3 class="text-lg font-bold mb-2">Audit &amp; Scoping</h3>
+<p class="text-sm text-on-surface-variant">Deep dive into your existing infrastructure and business goals.</p>
+</div>
+<div class="relative z-10 text-center px-4">
+<div class="w-24 h-24 bg-surface-container-lowest atrium-shadow rounded-full flex items-center justify-center mx-auto mb-6 border-4 border-background">
+<span class="text-2xl font-bold text-primary">02</span>
+</div>
+<h3 class="text-lg font-bold mb-2">Architectural Design</h3>
+<p class="text-sm text-on-surface-variant">Creating the structural blueprint using our Digital Atrium principles.</p>
+</div>
+<div class="relative z-10 text-center px-4">
+<div class="w-24 h-24 bg-surface-container-lowest atrium-shadow rounded-full flex items-center justify-center mx-auto mb-6 border-4 border-background">
+<span class="text-2xl font-bold text-primary">03</span>
+</div>
+<h3 class="text-lg font-bold mb-2">Iterative Build</h3>
+<p class="text-sm text-on-surface-variant">Agile development cycles with continuous integration and testing.</p>
+</div>
+<div class="relative z-10 text-center px-4">
+<div class="w-24 h-24 primary-gradient atrium-shadow rounded-full flex items-center justify-center mx-auto mb-6 border-4 border-background">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="rocket_launch">rocket_launch</span>
+</div>
+<h3 class="text-lg font-bold mb-2">Global Deployment</h3>
+<p class="text-sm text-on-surface-variant">Zero-downtime launch and ongoing architectural maintenance.</p>
+</div>
+</div>
+</section>
+<!-- Case Study Featured -->
+<section class="py-24 px-6">
+<div class="max-w-7xl mx-auto">
+<div class="bg-surface-container-lowest rounded-[3rem] overflow-hidden atrium-shadow flex flex-col lg:flex-row">
+<div class="lg:w-1/2">
+<img alt="Case study" class="w-full h-full object-cover min-h-[400px]" data-alt="sleek professional medical software interface being used on a large monitor in a bright healthcare office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzIIC9U1dNsLlHotOuye1lUjaNFQgJpP5gB2aIrmoGpXXszZKHwzwgmWm6l1iJjeyTdeFMDXqiMsPsHE0uqXQoasTjw1d61RWZqeDNoFScROJ2gwUDH0rF743nHc1-kCoK84ZYa3jfzV4fLas_LHtOdeux6U7rYS6zMhVMCJP3Upa2fL7m9pq8mVNGw2IRj9CYAIXndk9e7IhpPSECTqcIvN31iEjeC7wyJTaDV30jKLkq2EO315F-LdBTji8gbohb2B3bC-69LMTp"/>
+</div>
+<div class="lg:w-1/2 p-12 lg:p-20 flex flex-col justify-center">
+<div class="flex items-center gap-3 text-primary font-bold mb-6">
+<span class="material-symbols-outlined" data-icon="verified">verified</span>
+<span class="uppercase tracking-widest text-xs">Featured Case Study</span>
+</div>
+<h2 class="text-4xl font-extrabold mb-6 leading-tight">Reimagining Health-Tech Infrastructure for Medisync Global.</h2>
+<p class="text-on-surface-variant text-lg mb-10 leading-relaxed">
+                            How we transformed a fragmented legacy system into a unified, lightning-fast digital platform, reducing operational costs by 45% within 6 months.
+                        </p>
+<div class="grid grid-cols-2 gap-8 mb-12">
+<div>
+<p class="text-3xl font-bold text-on-surface">45%</p>
+<p class="text-sm text-on-surface-variant">Cost Reduction</p>
+</div>
+<div>
+<p class="text-3xl font-bold text-on-surface">1.2s</p>
+<p class="text-sm text-on-surface-variant">Page Load Speed</p>
+</div>
+</div>
+<button class="self-start px-8 py-4 bg-surface-container-low hover:bg-surface-container-high rounded-xl font-bold transition-colors">
+                            Read Full Transformation
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Form -->
+<section class="py-24 px-6 bg-surface">
+<div class="max-w-3xl mx-auto bg-surface-container-lowest p-10 md:p-16 rounded-[2rem] atrium-shadow">
+<div class="text-center mb-12">
+<h2 class="text-4xl font-extrabold mb-4">Start Your Project</h2>
+<p class="text-on-surface-variant">Ready to architect your digital future? Let's connect.</p>
+</div>
+<form class="space-y-6">
+<div class="grid md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-sm font-bold ml-1">Name</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl py-4 px-6 focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold ml-1">Email</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl py-4 px-6 focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="john@enterprise.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold ml-1">Inquiry Type</label>
+<select class="w-full bg-surface-container-low border-none rounded-xl py-4 px-6 focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all">
+<option>Software Development</option>
+<option>Cloud Infrastructure</option>
+<option>Digital Marketing</option>
+<option>Other</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold ml-1">Message</label>
+<textarea class="w-full bg-surface-container-low border-none rounded-xl py-4 px-6 focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all" placeholder="Tell us about your architectural goals..." rows="4"></textarea>
+</div>
+<button class="w-full primary-gradient text-white py-5 rounded-xl font-bold text-lg atrium-shadow hover:scale-[1.01] transition-transform" type="submit">
+                        Request Consultation
+                    </button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 border-t border-slate-200">
+<div class="max-w-7xl mx-auto px-6 py-16">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+<div class="md:col-span-1">
+<div class="text-xl font-bold text-slate-900 mb-6">Ornate<span class="text-primary">Techno</span></div>
+<p class="text-slate-500 text-sm leading-relaxed mb-8">Engineering premium digital environments for the modern enterprise since 2018.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center hover:bg-primary-container transition-colors group" href="#">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-white text-xl" data-icon="public">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center hover:bg-primary-container transition-colors group" href="#">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-white text-xl" data-icon="alternate_email">alternate_email</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6">Services</h4>
+<ul class="space-y-4 text-sm text-slate-500">
+<li><a class="hover:text-primary transition-colors" href="#">Web Designing</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">App Development</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Digital Marketing</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Cloud Services</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Company</h4>
+<ul class="space-y-4 text-sm text-slate-500">
+<li><a class="hover:text-primary transition-colors" href="#">About Us</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Careers</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Press Kit</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Support</h4>
+<ul class="space-y-4 text-sm text-slate-500">
+<li><a class="hover:text-primary transition-colors" href="#">Global Support</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Knowledge Base</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Community</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Security</a></li>
+</ul>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-slate-200">
+<p class="font-['Inter'] text-sm text-slate-500 mb-4 md:mb-0">© 2024 EnterpriseIT Solutions. Built for the Digital Atrium.</p>
+<div class="flex gap-8 text-sm text-slate-500">
+<a class="hover:underline transition-all" href="#">Privacy Policy</a>
+<a class="hover:underline transition-all" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
